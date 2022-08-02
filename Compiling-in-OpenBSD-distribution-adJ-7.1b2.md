@@ -1,6 +1,8 @@
 The adJ branch of this repository replicates the changes of the branch adJ of https://github.com/vtamara/newton-blockchain-ton
 
-To compile it in OpenBSD/adJ:
+OpenBSD/adJ 7.1b2 already has all the required pacakges (in particular `libmicrohttpd`)
+
+To compile it in OpenBSD/adJ 7.1b2:
 
 ```
 git clone https://github.com/pasosdeJesus/ton.git
