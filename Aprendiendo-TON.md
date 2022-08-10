@@ -6,3 +6,6 @@
 
 TVM
 * Códigos de salida estándar: https://ton.org/docs/#/smart-contracts/tvm_exit_codes
+
+FIFT
+* https://github.com/Piterden/TON-docs/blob/master/Fift.%20A%20Brief%20Introduction.md
