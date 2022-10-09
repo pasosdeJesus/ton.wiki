@@ -44,7 +44,7 @@ cmake --build . --target func
 
 Try it to compile the smart contract of a standard wallet with
 ```
-func -o w3.fif -SPA ../ton/crypto/smartcont/stdlib.fc ../ton/crypto/smartcont/wallet3-code.fc
+./crypto/func -o w3.fif -SPA ../ton/crypto/smartcont/stdlib.fc ../ton/crypto/smartcont/wallet3-code.fc
 ```
 
 Compile the compiler fift (assembler for TVM) with:
@@ -54,5 +54,6 @@ cmake --build . --target fift
 
 Try it to generate binary code from the w3.fif code of the previoous example with:
 ```
-fift -s w3.fif 
+export FIFTPATH=../ton/crypto/fift/lib:../ton/crypto/smartcont/
+./crypto/fift fift -s w3.fif 
 ```
