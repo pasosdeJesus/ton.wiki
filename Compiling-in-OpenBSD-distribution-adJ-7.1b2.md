@@ -1,6 +1,6 @@
 The adJ branch of this repository replicates the changes of the branch adJ of https://github.com/vtamara/newton-blockchain-ton
 
-OpenBSD/adJ 7.1b2 already has all the required packages (in particular `libmicrohttpd`)
+OpenBSD/adJ 7.1b2 already has all the required packages for running ton (in particular `libmicrohttpd`).  For compiling install `cmake`, `ninja` and `dwz`.
 
 To compile it in OpenBSD/adJ 7.1b2:
 
