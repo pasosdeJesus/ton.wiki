@@ -3,11 +3,7 @@ The `adJ` branch of this repository started by replicating the changes of the br
 These instruction are based on https://ton.org/docs/#/compile
 
 
-OpenBSD/adJ 7.1b2 already has all the required packages for running ton (in particular `libmicrohttpd`).  For compiling install `cmake`, `ninja` and `dwz`.
-
-To compile it in OpenBSD/adJ 7.1b2:
-
-Start with the base preparation:
+OpenBSD/adJ 7.1b2 already has all the required packages for running ton (in particular `libmicrohttpd`).  For compiling install `cmake`, `ninja` and `dwz`.  Then start with the base preparation:
 
 ```
 git clone https://github.com/pasosdeJesus/ton.git
