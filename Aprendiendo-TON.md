@@ -1,5 +1,5 @@
 
-We keep basic instruciones in spanish at <http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ton>
+Mantenemos instrucciones de como probar contratos inteligentes para TON en <http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ton>
 
 
 * https://ton.org/docs/#/
