@@ -1,5 +1,5 @@
 
-# 1. Compiling basic tools
+# 1. Compiling the basic tools
 
 The `adJ` branch of this repository started by replicating the changes of the branch adJ of https://github.com/vtamara/newton-blockchain-ton
 
