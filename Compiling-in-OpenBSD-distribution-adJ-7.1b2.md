@@ -15,13 +15,12 @@ cd ../liteclient-build
 cmake ../ton`
 ```
 
-After you can build each one of the components.  Start with `lite-client` (light client to connect to mainnet of testnet):
+After you can build each one of the components.  Start with `lite-client` (a client to connect to mainnet of testnet):
 ```
 cmake --build . --target lite-client
 ```
 
-Try it in main-net by running:
-
+Try it in mainnet by running:
 ```
 wget https://ton-blockchain.github.io/global.config.json
 ./lite-client/lite-client -C global.config.json
@@ -30,10 +29,9 @@ It will connect to a server that can answer commands (see them with help), for e
 ```
 last
 ```
-Exit que quit or Control-C
+Exit que `quit` or Control-C
 
-
-Compile the compiler func (high level language for smart contracts) with:
+Compile the compiler `func` (FunC is a high level language for smart contracts) with:
 ```
 cmake --build . --target func
 ```
@@ -53,3 +51,22 @@ Try it to generate binary code from the w3.fif code of the previoous example wit
 export FIFTPATH=../ton/crypto/fift/lib:../ton/crypto/smartcont/
 ./crypto/fift fift -s w3.fif 
 ```
+
+
+---
+
+Regarding the patch we have in the adJ branch of this repository against master of the upstream repository:
+
+1. We use to syncronize master of this repository with master of upstream
+2. In the branch adJ, we have not been able to use `git pull --rebase` to update the syncronize with master, what we have had to do is:
+
+       git checkout adJ
+       git reset HEAD~2  # To undo our changes
+       git pull origin master # To syncronize with the master of this repository that should be syncronized with master of upstream
+       # Reapply what is needed or find solution to new incompatibilities including
+       # Updating abseil-cpp to the version of 14th April 2022 that works on OpenBSD/adJ
+       git submodule update --init
+       cd third-party/abseil-cpp
+       git checkout 8c6e53ef3adb1227fffa442c50349dab134a54bc
+       cd ../..
+       git commit -m "Updating abseil-cpp to version of 14th April 2022 that supports OpenBSD/adJ" third-party/abseil-cpp
