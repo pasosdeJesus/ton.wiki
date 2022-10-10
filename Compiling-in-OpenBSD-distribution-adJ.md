@@ -1,9 +1,12 @@
+
+# 1. Compiling basic tools
+
 The `adJ` branch of this repository started by replicating the changes of the branch adJ of https://github.com/vtamara/newton-blockchain-ton
 
 These instruction are based on https://ton.org/docs/#/compile
 
 
-OpenBSD/adJ 7.1b2 already has all the required packages for running ton (in particular `libmicrohttpd`).  For compiling install `cmake`, `ninja` and `dwz`.  Then start with the base preparation:
+OpenBSD/adJ 7.1p1 already has all the required packages for running ton (in particular `libmicrohttpd`).  For compiling install `cmake`, `ninja` and `dwz`.  Then start with the base preparation:
 
 ```
 git clone https://github.com/pasosdeJesus/ton.git
@@ -53,7 +56,7 @@ export FIFTPATH=../ton/crypto/fift/lib:../ton/crypto/smartcont/
 ```
 
 
----
+# 2. Patches in branch adJ of this repository
 
 Regarding the patch we have in the adJ branch of this repository against master of the upstream repository:
 
@@ -70,3 +73,12 @@ Regarding the patch we have in the adJ branch of this repository against master 
        git checkout 8c6e53ef3adb1227fffa442c50349dab134a54bc
        cd ../..
        git commit -m "Updating abseil-cpp to version of 14th April 2022 that supports OpenBSD/adJ" third-party/abseil-cpp
+
+3.  Make sure that the compilation steps presented in first section work
+
+
+# 3. Port of the ton tools for OpenBSD/adJ
+
+Regarding the port of all the ton tools that we maintain at: https://github.com/pasosdeJesus/adJ/tree/main/arboldes/usr/ports/mystuff/net/ton
+
+That port uses the full compilation of cmake that we try only after the patches described in section 2 are working.
