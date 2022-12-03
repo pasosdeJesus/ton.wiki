@@ -18,7 +18,7 @@ cd ../liteclient-build
 cmake ../ton`
 ```
 
-After you can build each one of the components.  Start with `lite-client` (a client to connect to mainnet of testnet):
+After you can build each one of the components.  Start with `lite-client` (a client to connect to mainnet or testnet):
 ```
 cmake --build . --target lite-client
 ```
