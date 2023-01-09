@@ -18,12 +18,12 @@ cd ../liteclient-build
 cmake ../ton`
 ```
 
-After you can build each one of the components.  Start with `lite-client` (a client to connect to mainnet or testnet):
+After, you can build each one of the components.  Start with `lite-client` (a client to connect to mainnet or testnet):
 ```
 cmake --build . --target lite-client
 ```
 
-Try it in testnet by running the following (if you prefer to try mainnet instead use `https://ton-blockchain.github.io/global.config.json`):
+Try it in testnet by running the following (if you prefer to try mainnet instead replace `testnet-global.config.json` with `global.config.json`):
 ```
 wget https://ton-blockchain.github.io/testnet-global.config.json
 ./lite-client/lite-client -C testnet-global.config.json
