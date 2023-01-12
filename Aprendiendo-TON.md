@@ -1,5 +1,9 @@
 
-Mantenemos instrucciones de como probar contratos inteligentes para TON en <http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ton>
+Mantenemos instrucciones de como probar contratos inteligentes para TON en 
+<http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ton>
+
+Las tradujimos a inglés y publicamos como artículo en Ene.2023 en: 
+<https://dev.to/vtamara/developing-and-testing-a-simple-smart-contract-with-toncli-2le5>
 
 
 * https://ton.org/docs/#/
