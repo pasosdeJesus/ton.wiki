@@ -25,6 +25,9 @@ También es posible extraer información de contratos que ya estén en el blockc
 * https://toncenter.com/ -- de
 * Una compración entre ambos en: https://github.com/dvlkv/dorahacks
 
+Para ver detalle de la ejecución de un contrato en el blockchain es útil
+https://tonwhales.com/explorer
+
 -----
 
 Para subir contratos al blockchain
