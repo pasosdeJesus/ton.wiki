@@ -1,4 +1,3 @@
-
 Mantenemos instrucciones de como probar contratos inteligentes para TON en 
 <http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ton>
 
@@ -16,3 +15,18 @@ TVM
 
 FIFT
 * https://github.com/Piterden/TON-docs/blob/master/Fift.%20A%20Brief%20Introduction.md
+
+-----
+
+Para examinar contratos junto con su estado y probar sus métodos getter es muy útil:
+* https://ton.cx/
+También es posible extraer información de contratos que ya estén en el blockchain mediante APIs para javascript.
+* https://mainnet-v4.tonhubapi.com  -- de los mismos de TonWhales
+* https://toncenter.com/ -- de
+* Una compración entre ambos en: https://github.com/dvlkv/dorahacks
+
+-----
+
+Para subir contratos al blockchain
+
+
